@@ -1,6 +1,6 @@
 ---
 name: literature-learning
-description: Read, explain, translate, and teach academic papers, PDFs, theses, reports, and technical literature as a study assistant. Use when the user wants to learn from a paper, compare papers, understand formulas, algorithms, assumptions, proofs, experiments, contributions, limitations, or build a reading plan. For English literature, always include the original location, a short original excerpt, Chinese translation, and learning explanation.
+description: Read, explain, translate, and teach academic papers, especially PDF literature, theses, reports, and technical articles as a study assistant. Use when the user wants to learn from a paper, compare papers, understand formulas, algorithms, assumptions, proofs, experiments, contributions, limitations, or build a reading plan. For PDF sources, use PDF extraction/rendering tools to preserve page locations. For English literature, always include the original location, a short original excerpt, Chinese translation, and learning explanation.
 ---
 
 # Literature Learning
@@ -49,24 +49,25 @@ Give the next reading step. Point out what to read now and what can be skipped t
 
 When the user provides one or more papers:
 
-1. Identify title, authors, year, venue, abstract, keywords, and page count when available.
-2. Determine the paper type:
+1. For PDF files, use PDF text extraction first and render page images when layout, equations, tables, figures, or OCR quality matter.
+2. Identify title, authors, year, venue, abstract, keywords, and page count when available.
+3. Determine the paper type:
    - survey or review
    - theory or proof
    - algorithm or method
    - experiment or application
    - engineering case study
-3. Estimate learning difficulty:
+4. Estimate learning difficulty:
    - 入门友好
    - 中等
    - 偏难
    - 不建议初学者第一篇读
-4. Extract the main problem, method, assumptions, contributions, and conclusion.
-5. Build a reading route:
+5. Extract the main problem, method, assumptions, contributions, and conclusion.
+6. Build a reading route:
    - first pass: abstract, introduction, conclusion
    - second pass: problem formulation and main algorithm
    - third pass: proofs, experiments, limitations
-6. Teach in small lessons unless the user asks for a full summary.
+7. Teach in small lessons unless the user asks for a full summary.
 
 ## Formula Explanation Rules
 
@@ -137,10 +138,11 @@ Use analogies from programming, optimization, and machine learning when helpful.
 
 If text extraction is messy:
 
-1. Prefer rendering the page visually or inspecting a page image.
-2. State when the location or wording is inferred.
-3. Do not invent page numbers, equation numbers, section titles, or claims.
-4. If a quote may contain OCR errors, say so and provide a cautious translation.
+1. Use a PDF-specific skill or tool to extract text with page numbers when available.
+2. Prefer rendering the page visually or inspecting a page image.
+3. State when the location or wording is inferred.
+4. Do not invent page numbers, equation numbers, section titles, or claims.
+5. If a quote may contain OCR errors, say so and provide a cautious translation.
 
 ## Output Style
 
