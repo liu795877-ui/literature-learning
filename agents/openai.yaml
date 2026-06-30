@@ -1,0 +1,6 @@
+interface:
+  display_name: "Literature Learning"
+  short_description: "Study papers with quotes and translations."
+  default_prompt: "Use $literature-learning to explain this paper with source locations, short excerpts, translations, and study notes."
+policy:
+  allow_implicit_invocation: true
